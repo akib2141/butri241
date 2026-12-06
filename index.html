@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120818">
+  <title>butri nonchalant ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Italiana&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Atmospheric Multi-Layered Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+    <div class="bg-mesh"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grain"></div>
+  </div>
+  <div id="sparkles" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navigation -->
+  <nav class="top-nav" id="topNav" aria-label="Primary navigation">
+    <a href="#top" class="nav-brand">
+      <span class="brand-star">✦</span>
+      <span>butri</span>
+    </a>
+    <div class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#moments">Moments</a>
+      <a href="#film">Film</a>
+      <a href="#note">Note</a>
+    </div>
+    <button class="nav-music-pill" id="navMusicToggle" type="button" aria-label="Toggle background music">
+      <span class="nav-music-dot" aria-hidden="true"></span>
+      <span class="nav-music-text" id="navMusicLabel">Inaam</span>
+      <span class="equalizer mini-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="hero-halo" aria-hidden="true"></div>
+
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span>
+      <span class="eyebrow-text">A LITTLE WORLD OF YOU</span>
+      <span class="eyebrow-line"></span>
+    </div>
+
+    <div class="arc-wrap" aria-label="butri nonchalant">
+      <svg viewBox="0 0 760 250" role="img" aria-labelledby="arcTitle">
+        <title id="arcTitle">butri nonchalant</title>
+        <defs>
+          <path id="headingArc" d="M 65,215 Q 380,-22 695,215" />
+          <linearGradient id="arcTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#f2c4d4" />
+            <stop offset="50%" stop-color="#fff3f7" />
+            <stop offset="100%" stop-color="#e5c6a3" />
+          </linearGradient>
+        </defs>
+        <text fill="url(#arcTextGrad)">
+          <textPath href="#headingArc" startOffset="50%" text-anchor="middle">butri nonchalant</textPath>
+        </text>
+      </svg>
+    </div>
+
+    <p class="hero-sub">some moments deserve their own universe</p>
+    <div class="ornament" aria-hidden="true">✦ <span>♡</span> ✦</div>
+
+    <!-- Glassmorphic Music Player Card -->
+    <div class="music-deck" id="musicDeck">
+      <button class="music-button" id="musicToggle" type="button">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span class="music-copy">
+          <span id="musicLabel">Play our song</span>
+          <small class="music-track">“Inaam” · Jasleen Royal</small>
+        </span>
+        <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </button>
+      <div class="music-progress-wrap" aria-hidden="true">
+        <div class="music-progress-bar" id="musicProgress"></div>
+      </div>
+    </div>
+    <p class="music-note" id="musicStatus">Tap to soundtrack the memories</p>
+
+    <a href="#story" class="scroll-cue" aria-label="Scroll to story">
+      <span>SCROLL TO ENTER</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- Intro / Story Section -->
+    <section class="intro reveal" id="story">
+      <div class="intro-card glass-panel">
+        <p class="section-kicker">A COLLECTION OF LITTLE FOREVERS</p>
+        <h1>Every frame feels<br><em>a little like magic.</em></h1>
+        <p class="intro-copy">you are not my sister you're on of my biggest supporter you make my everything easeier and make evry momment speacil you're little annoying and sometimes dramatic but always my favourtie person. lucky to have a sister like you .</p>
+
+        <div class="story-pills" aria-label="Archive overview">
+          <a href="#moments" class="story-pill"><span>15</span> Saved Frames</a>
+          <a href="#film" class="story-pill"><span>01</span> Moving Memory</a>
+          <button type="button" class="story-pill" id="pillPlaySong"><span>♫</span> Inaam</button>
+        </div>
+
+        <div class="thin-line" aria-hidden="true"><span>♡</span></div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section reveal" id="moments">
+      <div class="section-heading">
+        <div class="heading-left">
+          <span class="section-num">01</span>
+          <span class="section-title">THE MOMENTS</span>
+        </div>
+        <div class="heading-actions">
+          <span class="heading-right">kept close, always</span>
+          <div class="view-switcher" role="group" aria-label="Gallery view mode">
+            <button type="button" class="view-btn active" id="viewStageBtn" data-view="stage">Stage</button>
+            <button type="button" class="view-btn" id="viewGridBtn" data-view="grid">All 15</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Spotlight Carousel Stage -->
+      <div class="stage-view" id="stageView">
+        <div class="gallery" id="gallery" aria-live="polite"></div>
+
+        <div class="active-caption-bar">
+          <span class="caption-index" id="activeCaptionIndex">FRAME 01</span>
+          <span class="caption-sep" aria-hidden="true">·</span>
+          <span class="caption-title" id="activeCaptionTitle">Late Night Glow</span>
+          <span class="caption-hint">Click frame to expand</span>
+        </div>
+
+        <div class="gallery-controls">
+          <button id="prevPhoto" type="button" aria-label="Previous photo">←</button>
+          <div class="gallery-dots" id="galleryDots" aria-label="Choose a photo"></div>
+          <span id="photoCount">01 / 15</span>
+          <button id="nextPhoto" type="button" aria-label="Next photo">→</button>
+        </div>
+      </div>
+
+      <!-- Editorial Masonry Grid View -->
+      <div class="grid-view" id="gridView" hidden></div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section reveal" id="film">
+      <div class="section-heading">
+        <div class="heading-left">
+          <span class="section-num">02</span>
+          <span class="section-title">A MOVING MEMORY</span>
+        </div>
+        <span class="heading-right">press play</span>
+      </div>
+
+      <div class="video-frame glass-panel">
+        <div class="video-glow" aria-hidden="true"></div>
+        <div class="video-corner tl" aria-hidden="true"></div>
+        <div class="video-corner tr" aria-hidden="true"></div>
+        <div class="video-corner bl" aria-hidden="true"></div>
+        <div class="video-corner br" aria-hidden="true"></div>
+
+        <div class="video-container">
+          <video id="memoryVideo" controls playsinline preload="metadata">
+            <source src="assets/memory-video.mp4" type="video/mp4">
+            Your browser does not support this video.
+          </video>
+        </div>
+      </div>
+      <p class="video-caption">A moment that deserves to be replayed.</p>
+    </section>
+
+    <!-- Love Note Section -->
+    <section class="letter reveal" id="note">
+      <div class="letter-card glass-panel">
+        <div class="letter-star" aria-hidden="true">✧</div>
+        <p class="section-kicker">03 / A SMALL NOTE</p>
+        <h2>In a world full of noise,<br><em>you are a favourite detail.</em></h2>
+        <p class="letter-copy">Some people become a beautiful part of our favourite memories without even trying. This little page is for the smiles, the tiny details, and every moment worth keeping.</p>
+        <div class="signature">with a little extra love <span>♡</span></div>
+
+        <button type="button" class="wish-button" id="wishButton">
+          <span>✦</span>
+          <span>Send a little sparkle</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>MADE OF MEMORIES</span>
+    <span aria-hidden="true">✦</span>
+    <span>AND A LITTLE MAGIC</span>
+    <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <!-- Enhanced Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span id="lightboxCounter">01 / 15</span>
+        <span class="lightbox-dot" aria-hidden="true">·</span>
+        <span id="lightboxCaption">Late Night Glow</span>
+      </div>
+      <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close">×</button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button class="lightbox-prev" id="lightPrev" type="button" aria-label="Previous">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImage" alt="A saved memory">
+      </figure>
+      <button class="lightbox-next" id="lightNext" type="button" aria-label="Next">›</button>
+    </div>
+
+    <div class="lightbox-thumbs" id="lightboxThumbs" aria-label="Thumbnail strip"></div>
+  </div>
+
+  <audio id="song" src="assets/inaam.mp3" preload="metadata" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
